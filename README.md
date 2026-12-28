@@ -147,10 +147,33 @@ The main task workflows include creating, viewing, editing, completing and delet
 
 
 \## CodeZero Usage
+### Activity 1: React Frontend Code Review
+- **Task:** Reviewed the React frontend using CodeZero.
+- **How it helped:** Explained task creation, editing, deletion, and completion.
+- **Findings:** Identified frontend improvements such as reopening completed tasks and adding delete confirmation.
+- **Independent verification:** Reviewed the React handlers and backend task model.
+- **Outcome:** Understood the frontend workflow. No code changes were made.
 
-Document the actual development activities completed using the CodeZero VS Code extension, including how it helped and how the generated changes were independently tested. Do not claim activities that were not performed.
+### Activity 2: Backend API Review
+- **Task:** Reviewed the Express.js backend API using CodeZero.
+- **How it helped:** Explained GET, POST, PATCH, and DELETE routes.
+- **Findings:** Identified validation gaps and error-handling improvements.
+- **Independent verification:** Checked backend routes and the Mongoose Task schema.
+- **Outcome:** Better understanding of backend API operations. No code changes were made.
 
+### Activity 3: MongoDB and Database Review
+- **Task:** Reviewed MongoDB connection and the Mongoose Task model.
+- **How it helped:** Explained how tasks are stored, retrieved, updated, and deleted.
+- **Findings:** Identified improvements involving connection validation, timestamps, pagination, and input security.
+- **Independent verification:** Reviewed the database connection file, Task model, and `.gitignore`.
+- **Outcome:** Better understanding of database management. No code changes were made.
 
+### Activity 4: Error Handling Review
+- **Task:** Reviewed frontend, backend, and database error handling.
+- **How it helped:** Identified possible failures during API requests and task operations.
+- **Findings:** Identified generic error messages, incorrect HTTP status codes, missing loading states, and stale UI risks.
+- **Independent verification:** Reviewed frontend API calls and backend route handlers.
+- **Outcome:** Understood possible failure scenarios and reliability improvements. No code changes were made.
 
 \## Author
 
